@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FileSure Company Intelligence
 
 **Understand a company's journey, financial performance and filing history in one place.**
@@ -104,3 +105,7 @@ Chart series use a 5-color CVD-safe palette pairing deep blue (`#1E40AF`), teal 
 ## Deployment
 
 Ready for static deployment on Vercel, Netlify, or Cloudflare Pages (`npm run build` outputs to `dist/`).
+=======
+# FileSure_project
+An AI-assisted corporate intelligence platform that transforms company filings into clear financial insights, corporate timelines, and explainable data-quality reports.
+>>>>>>> e0c11eb472e77690c9f4325a934cc8301114c6f0
